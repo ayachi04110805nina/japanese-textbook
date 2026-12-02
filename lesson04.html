@@ -381,6 +381,12 @@ table.forms.mo4 tr.grp .bi{display:inline-flex;gap:8px;align-items:baseline}
 table.forms.mo4 td{text-align:left;vertical-align:middle}
 table.forms.mo4 td .e{font-size:.85rem;color:#36434c}
 /* も（2026-12-02 作り直し） */
+.abwrap{display:flex;flex-direction:column;gap:4px}
+.abrow{display:flex;gap:10px;align-items:flex-end}
+.ablb{flex:none;width:2em;display:inline-flex;flex-direction:column;color:var(--muted);font-weight:700}
+.ablb .k{font-size:1.1rem;line-height:1.4;position:relative;top:-6px}
+.ablb .r{font-size:.74rem;line-height:1.15}
+
 .mo-key{background:var(--accent-soft);border:2px solid var(--accent);border-radius:14px;padding:12px 18px;margin:10px 0 14px;font-family:var(--jp);font-size:1.12rem;line-height:1.9}
 .mo-key .en3{display:block;font-family:var(--en);font-size:1rem;color:#36434c;line-height:1.55;margin-top:4px}
 .pts2.big .en3{font-size:1rem;line-height:1.6}
@@ -413,7 +419,7 @@ table.forms.mo4 td .e{font-size:.85rem;color:#36434c}
   <a href="#toc">Contents</a>
   <button id="rmBtn" class="on" type="button">Romaji: ON</button>
   <button id="furiBtn" class="on" type="button">ふりがな: ON</button>
-  <a href="lesson04_student.pdf?v=202612021852" target="_blank" rel="noopener">PDF</a>
+  <a href="lesson04_student.pdf?v=202612021900" target="_blank" rel="noopener">PDF</a>
   <a href="./">All lessons</a>
 </div>
 
@@ -533,12 +539,12 @@ table.forms.mo4 td .e{font-size:.85rem;color:#36434c}
 <div class="mo-row"><div class="jp">犬{いぬ}の 写真{しゃしん}<span class="pa">を</span> 撮{と}りました。<span class="en">I took a picture of a dog.</span></div><span class="ar">→</span><div class="jp"><span class="neww">猫{ねこ}の 写真{しゃしん}</span><span class="pm">も</span> 撮{と}りました。<span class="en">I took a picture of a cat, too.</span></div></div>
 </div>
 <div class="mo-sec"><div class="mo-head col"><div class="ln"><span class="chipb" style="background:#2a9d8f">に</span><span class="ar">→</span><span class="chipb ni">にも</span></div><div class="ln"><span class="chipb" style="background:#4a7fd1">で</span><span class="ar">→</span><span class="chipb de">でも</span></div></div>
-<div class="mo-note" style="margin:6px 0 12px">💡「に」「で」は カットしないで、後{うし}ろに「も」を つけます。「に」「で」が なくなると、「いつ」「どこ」が わからなくなるからです。<span class="en3">Don't cut に and で — just add も after them. Without に and で, you can't tell "when" or "where".</span></div>
+<div class="mo-key" style="margin:8px 0 12px">🔑「に」「で」は 消{け}さないで、そのまま のこします。その後{うし}ろに「も」を つけます。<br>「に」「で」が ないと、「いつ」「どこ」が わからなくなるからです。<span class="en3">Do not drop に or で. Keep them, and put も right after them. Without に and で, you can't tell "when" or "where".</span></div>
 <div class="mo-row"><div class="jp">火曜日{かようび}<span class="pni">に</span> クラスが あります。<span class="en">I have class on Tuesday.</span></div><span class="ar">→</span><div class="jp"><span class="neww">木曜日{もくようび}</span><span class="pni">に</span><span class="pm">も</span> クラスが あります。<span class="en">I have class on Thursday, too.</span></div></div>
 <div class="mo-row"><div class="jp">公園{こうえん}<span class="pde">で</span> 写真{しゃしん}を 撮{と}りました。<span class="en">I took pictures at the park.</span></div><span class="ar">→</span><div class="jp"><span class="neww">お寺{てら}</span><span class="pde">で</span><span class="pm">も</span> 写真{しゃしん}を 撮{と}りました。<span class="en">I took pictures at the temple, too.</span></div></div>
 </div>
 <h3 class="check"><span class="stage chk">ミニ確認{かくにん}</span><span class="bi"><span class="ja">「も」を 使{つか}って (b) を 言{い}いかえましょう。</span><span class="en">Rewrite (b) with も.</span></span></h3>
-<ol class="items one"><li><div class="s">(a) ラジさんは コーヒーを 飲{の}みます。(b) ルーカスさんは コーヒーを 飲{の}みます。</div></li><li><div class="s">(a) きのう 本{ほん}を 買{か}いました。(b) きのう ざっしを 買{か}いました。</div></li><li><div class="s">(a) 土曜日{どようび}に アルバイトを します。(b) 日曜日{にちようび}に アルバイトを します。</div></li></ol>
+<ol class="items one"><li><div class="abwrap"><div class="abrow"><span class="ablb"><span class="k">(a)</span><span class="r">&nbsp;</span></span><div class="s">ラジさんは コーヒーを 飲{の}みます。</div></div><div class="abrow"><span class="ablb"><span class="k">(b)</span><span class="r">&nbsp;</span></span><div class="s">ルーカスさんは コーヒーを 飲{の}みます。</div></div></div></li><li><div class="abwrap"><div class="abrow"><span class="ablb"><span class="k">(a)</span><span class="r">&nbsp;</span></span><div class="s">きのう 本{ほん}を 買{か}いました。</div></div><div class="abrow"><span class="ablb"><span class="k">(b)</span><span class="r">&nbsp;</span></span><div class="s">きのう ざっしを 買{か}いました。</div></div></div></li><li><div class="abwrap"><div class="abrow"><span class="ablb"><span class="k">(a)</span><span class="r">&nbsp;</span></span><div class="s">公園{こうえん}に 犬{いぬ}が います。</div></div><div class="abrow"><span class="ablb"><span class="k">(b)</span><span class="r">&nbsp;</span></span><div class="s">公園{こうえん}に 猫{ねこ}が います。</div></div></div></li><li><div class="abwrap"><div class="abrow"><span class="ablb"><span class="k">(a)</span><span class="r">&nbsp;</span></span><div class="s">土曜日{どようび}に アルバイトを します。</div></div><div class="abrow"><span class="ablb"><span class="k">(b)</span><span class="r">&nbsp;</span></span><div class="s">日曜日{にちようび}に アルバイトを します。</div></div></div></li><li><div class="abwrap"><div class="abrow"><span class="ablb"><span class="k">(a)</span><span class="r">&nbsp;</span></span><div class="s">図書館{としょかん}で 勉強{べんきょう}します。</div></div><div class="abrow"><span class="ablb"><span class="k">(b)</span><span class="r">&nbsp;</span></span><div class="s">うちで 勉強{べんきょう}します。</div></div></div></li></ol>
 <h3 class="talk"><span class="stage talk">話{はな}してみよう</span><span class="bi"><span class="ja">同{おな}じところを 見{み}つけよう</span><span class="en">Find what's the same</span></span></h3>
 <p class="task"><b>A.</b><span class="bi"><span class="ja">2つの絵{え}の 同{おな}じところを 見{み}つけて、「も」を 使{つか}って 言{い}いましょう。</span><span class="en">Find what is the same in each pair and say it with も.</span></span></p>
 <div class="pairs"><div class="pair"><div class="n">1</div><div class="two"><div><div class="av" data-who="lin" data-size="56"></div><span class="icon" data-icon="book" data-size="40"></span><div class="jp">リン</div></div><div><div class="av" data-who="amina" data-size="56"></div><span class="icon" data-icon="book" data-size="40"></span><div class="jp">アミナ</div></div></div></div><div class="pair"><div class="n">2</div><div class="two"><div><div class="av" data-who="yuuki" data-size="56"></div><span class="icon" data-icon="racket" data-size="40"></span><div class="jp">ゆうき</div></div><div><div class="av" data-who="raj" data-size="56"></div><span class="icon" data-icon="racket" data-size="40"></span><div class="jp">ラジ</div></div></div></div><div class="pair"><div class="n">3</div><div class="two"><div><div class="av" data-who="lucas" data-size="56"></div><span class="icon" data-icon="coffee" data-size="40"></span><div class="jp">ルーカス</div></div><div><div class="av" data-who="lucas" data-size="56"></div><span class="icon" data-icon="tea" data-size="40"></span><div class="jp">ルーカス</div></div></div></div><div class="pair"><div class="n">4</div><div class="two"><div><div class="av" data-who="ogawa" data-size="56"></div><span class="icon" data-icon="library" data-size="40"></span><div class="jp">おがわ先生{せんせい}</div></div><div><div class="av" data-who="ogawa" data-size="56"></div><span class="icon" data-icon="bookstore" data-size="40"></span><div class="jp">おがわ先生{せんせい}</div></div></div></div></div>
@@ -787,7 +793,7 @@ var ANSWERS = [
  ['Part 3 A',['リン：朝{あさ} パン、昼{ひる} ハンバーガー、晩{ばん} 魚{さかな}でした。','ラジ：朝{あさ} コーヒー、昼{ひる} ご飯{はん}、晩{ばん} 肉{にく}でした。','アミナ：朝{あさ} パン、昼{ひる} 野菜{やさい}、晩{ばん} ご飯{はん}でした。']],
  ['Part 4 ミニ確認{かくにん}',['会{あ}いました／会{あ}いませんでした','書{か}きました／書{か}きませんでした','来{き}ました／来{き}ませんでした','わかりました／わかりませんでした']],
  ['Part 4 A（例{れい}）',['火曜日{かようび}に 公園{こうえん}で 写真{しゃしん}を 撮{と}りました。','水曜日{すいようび}に カフェで 友{とも}だちに 会{あ}いました。','木曜日{もくようび}に スーパーで 買{か}い物{もの}を しました。','金曜日{きんようび}に レストランで 晩{ばん}ご飯{はん}を 食{た}べました。','土曜日{どようび}に お寺{てら}に 行{い}きました。写真{しゃしん}を 撮{と}りました。','日曜日{にちようび}に うちで テレビを 見{み}ました。']],
- ['Part 5 ミニ確認{かくにん}',['ルーカスさんも コーヒーを 飲{の}みます。','きのう ざっしも 買{か}いました。','日曜日{にちようび}にも アルバイトを します。']],
+ ['Part 5 ミニ確認{かくにん}',['ルーカスさんも コーヒーを 飲{の}みます。','きのう ざっしも 買{か}いました。','公園{こうえん}に 猫{ねこ}も います。','日曜日{にちようび}にも アルバイトを します。','うちでも 勉強{べんきょう}します。']],
  ['Part 5 A',['リンさんは 本{ほん}を 読{よ}みます。アミナさんも 本{ほん}を 読{よ}みます。','ゆうきさんは テニスを します。ラジさんも テニスを します。','ルーカスさんは コーヒーを 飲{の}みます。お茶{ちゃ}も 飲{の}みます。','おがわ先生{せんせい}は 図書館{としょかん}に 行{い}きます。本屋{ほんや}にも 行{い}きます。']],
  ['Part 6 ミニ確認{かくにん}',['二時間{にじかん}','四時間{よじかん}','九時間{くじかん}','一時間半{いちじかんはん}ぐらい']],
  ['Part 6 A',['七時間{しちじかん} 寝{ね}ました。','三時間{さんじかん} 勉強{べんきょう}しました。','四時間半{よじかんはん} アルバイトを しました。','二時間{にじかん} ゲームを しました。','一時間{いちじかん} テレビを 見{み}ました。']],
@@ -973,7 +979,7 @@ btn.addEventListener('click', function(){ setFuri(document.body.classList.contai
 /* PAGE_BREAKS: fixed break points (index of the child that starts each new page), written by tools/fix_pages.sh.
    Using fixed points keeps page numbers identical on every device. Empty = measure in this browser. */
 var PAGE_KEEP = {"p3":[9,14]};  /* p.11 = mini check, p.12 = talk A + Example box on one page */
-var PAGE_BREAKS = {"top":[],"cast":[],"vocab":[16,35,53],"p1":[10,16],"p2":[9,12,16],"p3":[9,14],"p4":[10],"p5":[5,8],"p6":[9],"p7":[12],"p8":[8,18],"p9":[5,12],"answers":[11,21,30,41],"teacher":[]};
+var PAGE_BREAKS = {"top":[],"cast":[],"vocab":[16,35,53],"p1":[10,16],"p2":[9,12,16],"p3":[9,14],"p4":[10],"p5":[5,6,8],"p6":[9],"p7":[12],"p8":[8,18],"p9":[5,12],"answers":[11,21,32,43],"teacher":[]};
 function paginate(){
   /* split long lists / dialogues / example grids / tables into small pieces so pages can be filled */
   (function(){
