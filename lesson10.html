@@ -350,13 +350,21 @@ ruby rt{font-size:.56em;color:#3d4a53;font-weight:500}
 #p3 .ex b,#p3 .example b{color:#e02d2d;font-weight:900}
 #p3 .example ul.useno{margin:6px 0 0;padding-left:1.3em;line-height:2.1}
 
-/* Part 5 くなる/になる how to choose (2026-12-12) */
-#p5 table.kn{margin:6px 0 8px}
-#p5 .note table.kn th{white-space:nowrap;width:5.2em!important;padding:4px 8px;color:var(--accent);font-size:1.05rem}
-#p5 .note table.kn td{font-size:15px;padding:3px 10px}
-#p5 ul.kn2{margin:4px 0 0;padding-left:1.3em;line-height:1.9}
+/* Part 5 くなる/になる explanation (2026-12-12) */
+#p5 .knstep{border:1px solid #d6e6ea;border-radius:10px;padding:8px 14px;margin:8px 0}
+#p5 .knstep .kh{font-family:var(--jp);font-weight:800;font-size:1.15rem;color:#1f5f6e}
+#p5 .knstep .num{display:inline-block;width:1.5em;height:1.5em;line-height:1.5em;text-align:center;border-radius:50%;background:#1f7a8c;color:#fff;font-size:.85rem;margin-right:8px;vertical-align:middle}
+#p5 .knstep p{margin:2px 0}
+#p5 .kx{font-family:var(--jp);font-size:15px;white-space:nowrap;line-height:2.1;background:#f5fafb;border-radius:8px;padding:2px 10px;margin-top:4px}
+#p5 .kx b,#p5 .note b{color:var(--accent)}
+#p5 .note .kx{background:#fff}
+#p5 .note p.kmem{font-size:1.1rem;font-weight:700}
+#p5 ul.kn2{margin:4px 0;padding-left:1.3em;line-height:1.9}
 #p5 ul.kn2 .bi>.en{display:block;font-size:12px;color:#55636c;line-height:1.4}
-#p5 .note b{color:var(--accent)}
+#p5 .knwrap{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0}
+#p5 .knwrap .knstep{margin:0}
+#p5 .note .bi b,#p5 .note .kx b{color:var(--accent)}
+#p5 .note p{margin:4px 0}
 /* end Part 5 */
 </style>
 </head>
@@ -365,7 +373,7 @@ ruby rt{font-size:.56em;color:#3d4a53;font-weight:500}
   <span class="tt">Lesson 10 · 冬休みの予定</span>
   <a href="#toc">Contents</a>
   <button id="furiBtn" class="on" type="button">ふりがな: ON</button>
-  <a href="lesson10_student.pdf?v=202612121307" target="_blank" rel="noopener">PDF</a>
+  <a href="lesson10_student.pdf?v=202612121340" target="_blank" rel="noopener">PDF</a>
   <a href="./">All lessons</a>
 </div>
 
@@ -449,9 +457,10 @@ ruby rt{font-size:.56em;color:#3d4a53;font-weight:500}
 <section class="page" id="p5">
 <div class="part-head"><span class="badge">PART 5</span><h2>〜くなる・〜になる<small>Changes</small></h2></div>
 <h3 class="sub"><span class="tag">GRAMMAR 5</span><span class="bi"><span class="ja">〜くなる・〜になる</span><span class="en">Becoming …</span></span></h3>
-<div class="table-wrap"><table class="forms"><tr><th><span class="bi"><span class="ja">い形容詞{けいようし}</span><span class="en">い-adj.</span></span></th><td class="s">暖{あたた}かい → 暖{あたた}か<b>くなる</b>　いい → <b>よくなる</b></td></tr><tr><th><span class="bi"><span class="ja">な形容詞{けいようし}</span><span class="en">な-adj.</span></span></th><td class="s">静{しず}か（な） → 静{しず}か<b>になる</b></td></tr><tr><th><span class="bi"><span class="ja">名詞{めいし}</span><span class="en">noun</span></span></th><td class="s">医者{いしゃ} → 医者{いしゃ}<b>になる</b></td></tr></table></div>
+<div class="knwrap"><div class="knstep"><div class="kh"><span class="num">1</span>い形容詞{けいようし} → 「<span class="hl3">く</span>＋なる」</div><p><span class="bi"><span class="ja">最後{さいご}の「い」を「く」に 変{か}えます。</span><span class="en">Change the last い to く.</span></span></p><div class="kx">寒{さむ}い → 寒{さむ}<b>くなる</b>　／　大{おお}きい → 大{おお}き<b>くなる</b><br>忙{いそが}しい → 忙{いそが}し<b>くなる</b>　／　安{やす}い → 安{やす}<b>くなる</b></div></div>
+<div class="knstep"><div class="kh"><span class="num">2</span>な形容詞{けいようし}・名詞{めいし} → 「<span class="hl3">に</span>＋なる」</div><p><span class="bi"><span class="ja">ことばは 変{か}えずに、「に」を つけます。</span><span class="en">Don't change the word. Just add に.</span></span></p><div class="kx">元気{げんき} → 元気{げんき}<b>になる</b>　／　静{しず}か → 静{しず}か<b>になる</b><br>先生{せんせい} → 先生{せんせい}<b>になる</b>　／　春{はる} → 春{はる}<b>になる</b></div></div></div>
 <div class="ex"><div class="s">寒{さむ}くなりましたね。</div><div class="e">It has gotten cold, hasn't it?</div><div class="s">リンさんは 前{まえ}より 日本語{にほんご}が 上手{じょうず}になりました。</div><div class="e">Lin has gotten better at Japanese than before.</div><div class="s">弟{おとうと}は 医者{いしゃ}に なりました。</div><div class="e">My younger brother became a doctor.</div></div>
-<div class="note"><h4><span class="bi"><span class="ja">「くなる」？「になる」？ 見分{みわ}け方{かた}</span><span class="en">How to choose: くなる or になる</span></span></h4><p><span class="bi"><span class="ja">意味{いみ}ではなく、ことばの 種類{しゅるい}で 決{き}まります。名詞{めいし}の 前{まえ}に つけてみると わかります。</span><span class="en">It depends on the type of word, not the meaning. Try putting it before a noun.</span></span></p><table class="nd kn"><tr><th>くなる</th><td><span class="bi"><span class="ja">「〜い ＋ 名詞{めいし}」</span><span class="en">〜い + noun → い-adj.</span></span></td><td><span class="bi"><span class="ja">暖{あたた}かい 部屋{へや} → 暖{あたた}か<b>くなる</b></span><span class="en">warm room → become warm</span></span></td></tr><tr><th>になる</th><td><span class="bi"><span class="ja">「〜な ＋ 名詞{めいし}」／ 名詞{めいし}</span><span class="en">〜な + noun → な-adj. / noun</span></span></td><td><span class="bi"><span class="ja">静{しず}かな 部屋{へや} → 静{しず}か<b>になる</b><br>医者{いしゃ} → 医者{いしゃ}<b>になる</b></span><span class="en">quiet room → become quiet / become a doctor</span></span></td></tr></table><ul class="kn2"><li><span class="bi"><span class="ja">「い」で 終{お}わっても な形容詞{けいようし}：きれい・きらい・有名{ゆうめい}　<br>○ きれい<b>になる</b>　× きれくなる</span><span class="en">きれい, きらい, 有名 end in い but are な-adj.: きれいな部屋 → きれいになる</span></span></li><li><span class="bi"><span class="ja">× 暖{あたた}かいになる　○ 暖{あたた}か<b>くなる</b></span><span class="en">For い-adjectives, never say 〜いになる.</span></span></li></ul></div>
+<div class="note"><h4><span class="bi"><span class="ja">覚{おぼ}え方{かた}</span><span class="en">How to remember</span></span></h4><p class="kmem"><span class="bi"><span class="ja">い形容詞{けいようし}は「<b>く</b>」、それ以外{いがい}は「<b>に</b>」です。</span><span class="en">い-adjectives take く. Everything else takes に.</span></span></p><p><span class="bi"><span class="ja">ただし、注意{ちゅうい}する ことばが あります。</span><span class="en">But watch out for these words:</span></span></p><ul class="kn2"><li><span class="bi"><span class="ja">いい → <b>よくなる</b>　（×いくなる）</span><span class="en">いい becomes よくなる, not いくなる.</span></span></li><li><span class="bi"><span class="ja">きれい → きれい<b>になる</b>　「きれい」は「い」で 終{お}わりますが、な形容詞{けいようし}です。（きらい・有名{ゆうめい}も 同{おな}じ）</span><span class="en">きれい ends in い, but it is a な-adjective (so are きらい and 有名).</span></span></li></ul><p><span class="bi"><span class="ja">迷{まよ}ったら、その ことばの 後{あと}に「な」が つくか 考{かんが}えましょう。</span><span class="en">If you're not sure, check whether な can follow the word.</span></span></p><div class="kx">きれい<b>な</b> 部屋{へや} → きれい<b>になる</b>　／　寒{さむ}い 日{ひ} → 寒{さむ}<b>くなる</b></div></div>
 <h3 class="talk"><span class="stage talk">話{はな}してみよう</span><span class="bi"><span class="ja">前{まえ}と 今{いま}</span><span class="en">Before and now</span></span></h3>
 <p class="task"><b>A.</b><span class="bi"><span class="ja">絵{え}を 見{み}て、「〜くなりました／〜になりました」と 言{い}いましょう。</span><span class="en">Look at the pictures and say how things changed.</span></span></p>
 <div class="pcards" style="grid-template-columns:repeat(4,minmax(0,1fr))"><div class="pcard"><div class="lbl">1</div><span class="icon" data-icon="sleep" data-size="56"></span><div class="t" style="font-weight:800;color:var(--accent);line-height:2">眠{ねむ}い</div></div><div class="pcard"><div class="lbl">2</div><span class="icon" data-icon="medicine" data-size="56"></span><div class="t" style="font-weight:800;color:var(--accent);line-height:2">元気{げんき}</div></div><div class="pcard"><div class="lbl">3</div><span class="icon" data-icon="kid" data-size="56"></span><div class="t" style="font-weight:800;color:var(--accent);line-height:2">大{おお}きい</div></div><div class="pcard"><div class="lbl">4</div><span class="icon" data-icon="cloud" data-size="56"></span><div class="t" style="font-weight:800;color:var(--accent);line-height:2">寒{さむ}い</div></div><div class="pcard"><div class="lbl">5</div><span class="icon" data-icon="money" data-size="56"></span><div class="t" style="font-weight:800;color:var(--accent);line-height:2">お金持{かねも}ち</div></div><div class="pcard"><div class="lbl">6</div><span class="icon" data-icon="flower" data-size="56"></span><div class="t" style="font-weight:800;color:var(--accent);line-height:2">春{はる}</div></div><div class="pcard"><div class="lbl">7</div><span class="icon" data-icon="aircon" data-size="56"></span><div class="t" style="font-weight:800;color:var(--accent);line-height:2">涼{すず}しい</div></div><div class="pcard"><div class="lbl">8</div><span class="icon" data-icon="house" data-size="56"></span><div class="t" style="font-weight:800;color:var(--accent);line-height:2">きれい</div></div></div>
