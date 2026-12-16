@@ -433,6 +433,16 @@ table.twr .bi>.en{display:block}
 .tkeq .bi>.ja{font-weight:700}
 .tkeq .bi>.en{display:block;font-size:13px;font-style:italic;color:#44525c}
 /* end Part 7 */
+/* Part 7 と: colored と with (and)/(with) under it (2026-12-16) */
+.toex b.to .k,.toex b.to .r{color:var(--accent);font-weight:800}
+.toex b.to .ch{position:relative}
+.toex b.to .ch::after{position:absolute;left:50%;transform:translateX(-50%);top:100%;white-space:nowrap;font-size:12px;font-weight:700;color:var(--accent);line-height:1.2}
+.toex b.to.and .ch::after{content:"(and)"}
+.toex b.to.with .ch::after{content:"(with)"}
+.toex b.hitori .k,.toex b.hitori .r{color:#1f6fd1;font-weight:800}
+.toex .s{padding-bottom:14px}
+.toex .e{padding-bottom:10px}
+/* end Part 7 と */
 </style>
 </head>
 <body>
@@ -441,7 +451,7 @@ table.twr .bi>.en{display:block}
   <a href="#toc">Contents</a>
   <button id="rmBtn" class="on" type="button">Romaji: ON</button>
   <button id="furiBtn" class="on" type="button">ふりがな: ON</button>
-  <a href="lesson04_student.pdf?v=202612162026" target="_blank" rel="noopener">PDF</a>
+  <a href="lesson04_student.pdf?v=202612162030" target="_blank" rel="noopener">PDF</a>
   <a href="./">All lessons</a>
 </div>
 
@@ -599,10 +609,10 @@ table.twr .bi>.en{display:block}
 <p><span class="bi"><span class="ja">「たくさん」は 名詞{めいし}の前{まえ}か、「を」「が」の後{あと}に 置{お}きます。</span><span class="en">Put たくさん before the noun, or after を / が.</span></span></p>
 <div class="tkpair"><div class="s">お寺{てら}で <b class="tn">写真{しゃしん}を</b> <b class="tk">たくさん</b> 撮{と}りました。</div><div class="s">お寺{てら}で <b class="tk">たくさん</b> <b class="tn">写真{しゃしん}を</b> 撮{と}りました。</div><div class="tkeq"><span class="eqm">＝</span><span class="bi"><span class="ja">どちらも 同{おな}じ 意味{いみ}です。</span><span class="en">Both mean the same: "I took a lot of pictures at the temple."</span></span></div></div><div class="tkpair"><div class="s">公園{こうえん}に <b class="tn">子供{こども}が</b> <b class="tk">たくさん</b> います。</div><div class="s">公園{こうえん}に <b class="tk">たくさん</b> <b class="tn">子供{こども}が</b> います。</div><div class="tkeq"><span class="eqm">＝</span><span class="bi"><span class="ja">どちらも 同{おな}じ 意味{いみ}です。</span><span class="en">Both mean the same: "There are a lot of children in the park."</span></span></div></div>
 <h3 class="sub"><span class="tag">GRAMMAR 8</span><span class="bi"><span class="ja">「と」</span><span class="en">と (and / with)</span></span></h3>
-<div class="pts2"><ul><li><span class="hl3">「と」</span>は 名詞{めいし}と 名詞{めいし}を つなぎます（AとB）。</li><li>また、<span class="hl3">「だれと」</span>するかも<span class="hl3">「と」</span>で 言{い}います。</li></ul><div class="en3">と joins two nouns (A and B). It also shows who you do something with.</div></div>
-<div class="ex"><div class="s">パンと コーヒーを 買{か}いました。</div><div class="e">I bought bread and coffee.</div><div class="s">リンさんは アミナさん<b>と</b> カフェに 行{い}きました。</div><div class="e">Lin went to a café with Amina.</div><div class="s">わたしは 一人{ひとり}で 映画{えいが}を 見{み}ました。</div><div class="e">I watched a movie alone.</div></div>
+<div class="pts2"><ul><li><span class="hl3">「と」</span>は 名詞{めいし}と 名詞{めいし}を つなぎます（AとB）。</li><li>また、<span class="hl3">「だれと」</span>するかも<span class="hl3">「と」</span>で 言{い}います。</li><li>だれとも いっしょじゃない ときは<span class="hl3">「一人{ひとり}で」</span>と 言{い}います。</li></ul><div class="en3">と joins two nouns (A and B). It also shows who you do something with. If you do something with no one, say 一人で (alone).</div></div>
+<div class="ex stack toex"><div class="s">パン <b class="to and">と</b> コーヒーを 買{か}いました。</div><div class="e">I bought bread and coffee.</div><div class="s">リンさんは アミナさん <b class="to with">と</b> カフェに 行{い}きました。</div><div class="e">Lin went to a café with Amina.</div><div class="s">わたしは <b class="hitori">一人{ひとり}で</b> 映画{えいが}を 見{み}ました。</div><div class="e">I watched a movie alone.</div></div>
 <h3 class="check"><span class="stage chk">ミニ確認{かくにん}</span><span class="bi"><span class="ja">「と」を 使{つか}って 言{い}いましょう。</span><span class="en">Say it with と.</span></span></h3>
-<ol class="items "><li><div class="s">I bought a pen and a notebook.</div></li><li><div class="s">I went to the park with Yuuki.</div></li><li><div class="s">I ate lunch with my friend.</div></li></ol>
+<ol class="items one"><li><div class="s">I bought a pen and a notebook.</div></li><li><div class="s">I went to the park with Yuuki.</div></li><li><div class="s">I ate lunch with my friend.</div></li></ol>
 <h3 class="talk"><span class="stage talk">話{はな}してみよう</span><span class="bi"><span class="ja">だれと 何{なに}を しましたか</span><span class="en">Who did what with whom?</span></span></h3>
 <p class="task"><b>A.</b><span class="bi"><span class="ja">リンさんの 週末{しゅうまつ}の 写真{しゃしん}です。だれと どこで 何{なに}を したか 言{い}いましょう。「たくさん」も 使{つか}ってみましょう。</span><span class="en">These are Lin's weekend photos. Say who she was with, where, and what they did. Try to use たくさん, too.</span></span></p>
 <div class="pcards"><div class="pcard photo"><div class="lbl">土曜日{どようび}</div><div style="display:flex;justify-content:center"><div class="av" data-who="lin" data-size="62"></div><div class="av" data-who="amina" data-size="62"></div></div><div class="props"><span class="icon" data-icon="temple" data-size="40"></span><span class="icon" data-icon="camera" data-size="40"></span></div></div><div class="pcard photo"><div class="lbl">土曜日{どようび}</div><div style="display:flex;justify-content:center"><div class="av" data-who="lin" data-size="62"></div><div class="av" data-who="yuuki" data-size="62"></div></div><div class="props"><span class="icon" data-icon="cafe" data-size="40"></span><span class="icon" data-icon="coffee" data-size="40"></span></div></div><div class="pcard photo"><div class="lbl">日曜日{にちようび}</div><div style="display:flex;justify-content:center"><div class="av" data-who="lin" data-size="62"></div></div><div class="props"><span class="icon" data-icon="bookstore" data-size="40"></span><span class="icon" data-icon="book" data-size="40"></span></div></div></div>
