@@ -421,6 +421,18 @@ table.twr td:nth-child(2){width:36%}
 table.twr .bi>.en,table.twr small{font-size:12px;color:#55636c}
 table.twr .bi>.en{display:block}
 /* end Part 6 */
+/* Part 7 たくさん: two word orders, same meaning (2026-12-16) */
+.tkpair{border:1px solid #d6e6ea;border-radius:10px;padding:6px 14px 8px;margin:10px 0;background:#fbfdfd}
+.tkpair .s{line-height:2}
+.tkpair b.tn{color:#1f6fd1;font-weight:800}
+.tkpair b.tk{color:var(--accent);font-weight:800;background:#fdebe4;border-radius:4px;padding:0 3px}
+.tkpair b.tn .r{color:#1f6fd1}
+.tkpair b.tk .r{color:var(--accent)}
+.tkeq{display:flex;align-items:baseline;gap:8px;margin-top:4px;color:#2f3c45}
+.tkeq .eqm{font-weight:900;color:#1f7a8c;font-size:1.2rem}
+.tkeq .bi>.ja{font-weight:700}
+.tkeq .bi>.en{display:block;font-size:13px;font-style:italic;color:#44525c}
+/* end Part 7 */
 </style>
 </head>
 <body>
@@ -429,7 +441,7 @@ table.twr .bi>.en{display:block}
   <a href="#toc">Contents</a>
   <button id="rmBtn" class="on" type="button">Romaji: ON</button>
   <button id="furiBtn" class="on" type="button">ふりがな: ON</button>
-  <a href="lesson04_student.pdf?v=202612051629" target="_blank" rel="noopener">PDF</a>
+  <a href="lesson04_student.pdf?v=202612162026" target="_blank" rel="noopener">PDF</a>
   <a href="./">All lessons</a>
 </div>
 
@@ -585,7 +597,7 @@ table.twr .bi>.en{display:block}
 <div class="part-head"><span class="badge">PART 7</span><h2>たくさん・〜と<small>A lot / with</small></h2></div>
 <h3 class="sub"><span class="tag">GRAMMAR 7</span><span class="bi"><span class="ja">たくさん</span><span class="en">A lot</span></span></h3>
 <p><span class="bi"><span class="ja">「たくさん」は 名詞{めいし}の前{まえ}か、「を」「が」の後{あと}に 置{お}きます。</span><span class="en">Put たくさん before the noun, or after を / が.</span></span></p>
-<div class="ex"><div class="s">お寺{てら}で 写真{しゃしん}を たくさん 撮{と}りました。／たくさん 写真{しゃしん}を 撮{と}りました。</div><div class="e">I took a lot of pictures at the temple.</div><div class="s">公園{こうえん}に 子供{こども}が たくさん います。</div><div class="e">There are a lot of children in the park.</div></div>
+<div class="tkpair"><div class="s">お寺{てら}で <b class="tn">写真{しゃしん}を</b> <b class="tk">たくさん</b> 撮{と}りました。</div><div class="s">お寺{てら}で <b class="tk">たくさん</b> <b class="tn">写真{しゃしん}を</b> 撮{と}りました。</div><div class="tkeq"><span class="eqm">＝</span><span class="bi"><span class="ja">どちらも 同{おな}じ 意味{いみ}です。</span><span class="en">Both mean the same: "I took a lot of pictures at the temple."</span></span></div></div><div class="tkpair"><div class="s">公園{こうえん}に <b class="tn">子供{こども}が</b> <b class="tk">たくさん</b> います。</div><div class="s">公園{こうえん}に <b class="tk">たくさん</b> <b class="tn">子供{こども}が</b> います。</div><div class="tkeq"><span class="eqm">＝</span><span class="bi"><span class="ja">どちらも 同{おな}じ 意味{いみ}です。</span><span class="en">Both mean the same: "There are a lot of children in the park."</span></span></div></div>
 <h3 class="sub"><span class="tag">GRAMMAR 8</span><span class="bi"><span class="ja">「と」</span><span class="en">と (and / with)</span></span></h3>
 <div class="pts2"><ul><li><span class="hl3">「と」</span>は 名詞{めいし}と 名詞{めいし}を つなぎます（AとB）。</li><li>また、<span class="hl3">「だれと」</span>するかも<span class="hl3">「と」</span>で 言{い}います。</li></ul><div class="en3">と joins two nouns (A and B). It also shows who you do something with.</div></div>
 <div class="ex"><div class="s">パンと コーヒーを 買{か}いました。</div><div class="e">I bought bread and coffee.</div><div class="s">リンさんは アミナさん<b>と</b> カフェに 行{い}きました。</div><div class="e">Lin went to a café with Amina.</div><div class="s">わたしは 一人{ひとり}で 映画{えいが}を 見{み}ました。</div><div class="e">I watched a movie alone.</div></div>
@@ -989,8 +1001,8 @@ btn.addEventListener('click', function(){ setFuri(document.body.classList.contai
    on a computer, on a phone, and in the printed PDF. */
 /* PAGE_BREAKS: fixed break points (index of the child that starts each new page), written by tools/fix_pages.sh.
    Using fixed points keeps page numbers identical on every device. Empty = measure in this browser. */
-var PAGE_KEEP = {"p3":[9,14]};  /* p.11 = mini check, p.12 = talk A + Example box on one page */
-var PAGE_BREAKS = {"top":[],"cast":[],"vocab":[16,35,53],"p1":[10,16],"p2":[9,12,16],"p3":[9,14],"p4":[10],"p5":[5,6,8],"p6":[7],"p7":[12],"p8":[8,18],"p9":[5,12],"answers":[11,21,32,43],"teacher":[]};
+var PAGE_KEEP = {"p3":[9,14],"p7":[10]};  /* p.11 = mini check, p.12 = talk A + Example box on one page */
+var PAGE_BREAKS = {"top":[],"cast":[],"vocab":[16,35,53],"p1":[10,16],"p2":[9,12,16],"p3":[9,14],"p4":[10],"p5":[5,6,8],"p6":[7],"p7":[10],"p8":[8,18],"p9":[5,12],"answers":[11,21,32,43],"teacher":[]};
 function paginate(){
   /* split long lists / dialogues / example grids / tables into small pieces so pages can be filled */
   (function(){
