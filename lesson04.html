@@ -444,6 +444,14 @@ table.twr .bi>.en{display:block}
 .toex .s{padding-bottom:14px}
 .toex .e{padding-bottom:10px}
 /* end Part 7 と */
+/* Part 7 talk cards: captions + たくさん tag (2026-12-16) */
+.pcards.wk .props{display:flex;justify-content:center;gap:18px;align-items:flex-start}
+.pcards.wk .it{display:flex;flex-direction:column;align-items:center;min-width:64px}
+.pcards.wk .it .cj{font-family:var(--jp);font-weight:700;font-size:15px;margin-top:3px}
+.pcards.wk .it .ce{font-size:12px;color:#55636c;line-height:1.2}
+.tktag{display:inline-block;background:var(--accent);color:#fff;font-family:var(--jp);font-weight:800;font-size:12px;border-radius:999px;padding:1px 8px;margin-top:3px;line-height:1.5}
+.task .tktag{font-size:.8em;vertical-align:middle;margin:0 2px}
+/* end Part 7 talk */
 </style>
 </head>
 <body>
@@ -452,7 +460,7 @@ table.twr .bi>.en{display:block}
   <a href="#toc">Contents</a>
   <button id="rmBtn" class="on" type="button">Romaji: ON</button>
   <button id="furiBtn" class="on" type="button">ふりがな: ON</button>
-  <a href="lesson04_student.pdf?v=202612162033" target="_blank" rel="noopener">PDF</a>
+  <a href="lesson04_student.pdf?v=202612162044" target="_blank" rel="noopener">PDF</a>
   <a href="./">All lessons</a>
 </div>
 
@@ -615,9 +623,9 @@ table.twr .bi>.en{display:block}
 <h3 class="check"><span class="stage chk">ミニ確認{かくにん}</span><span class="bi"><span class="ja">「と」を 使{つか}って 言{い}いましょう。</span><span class="en">Say it with と.</span></span></h3>
 <ol class="items one"><li><div class="s">I bought a pen and a notebook.</div></li><li><div class="s">I went to the park with Yuuki.</div></li><li><div class="s">I ate lunch with my friend.</div></li></ol>
 <h3 class="talk"><span class="stage talk">話{はな}してみよう</span><span class="bi"><span class="ja">だれと 何{なに}を しましたか</span><span class="en">Who did what with whom?</span></span></h3>
-<p class="task"><b>A.</b><span class="bi"><span class="ja">リンさんの 週末{しゅうまつ}の 写真{しゃしん}です。だれと どこで 何{なに}を したか 言{い}いましょう。「たくさん」も 使{つか}ってみましょう。</span><span class="en">These are Lin's weekend photos. Say who she was with, where, and what they did. Try to use たくさん, too.</span></span></p>
-<div class="pcards"><div class="pcard photo"><div class="lbl">土曜日{どようび}</div><div style="display:flex;justify-content:center"><div class="av" data-who="lin" data-size="62"></div><div class="av" data-who="amina" data-size="62"></div></div><div class="props"><span class="icon" data-icon="temple" data-size="40"></span><span class="icon" data-icon="camera" data-size="40"></span></div></div><div class="pcard photo"><div class="lbl">土曜日{どようび}</div><div style="display:flex;justify-content:center"><div class="av" data-who="lin" data-size="62"></div><div class="av" data-who="yuuki" data-size="62"></div></div><div class="props"><span class="icon" data-icon="cafe" data-size="40"></span><span class="icon" data-icon="coffee" data-size="40"></span></div></div><div class="pcard photo"><div class="lbl">日曜日{にちようび}</div><div style="display:flex;justify-content:center"><div class="av" data-who="lin" data-size="62"></div></div><div class="props"><span class="icon" data-icon="bookstore" data-size="40"></span><span class="icon" data-icon="book" data-size="40"></span></div></div></div>
-<div class="example"><span class="lbl">Example</span><div class="s">リンさんは 土曜日{どようび}に アミナさんと お寺{てら}に 行{い}きました。写真{しゃしん}を たくさん 撮{と}りました。</div></div>
+<p class="task"><b>A.</b><span class="bi"><span class="ja">リンさんの しゅうまつです。だれと どこで なにを したか いいましょう。<span class="tktag">たくさん</span> が あるときは「たくさん」も つかいましょう。</span><span class="en">This is Lin's weekend. Say who she was with, where she went, and what she did. When you see <span class="tktag">たくさん</span>, use たくさん too.</span></span></p>
+<div class="pcards wk"><div class="pcard photo"><div class="lbl">きんようび</div><div style="display:flex;justify-content:center"><div class="av" data-who="lin" data-size="62"></div><div class="av" data-who="amina" data-size="62"></div></div><div class="props"><span class="it"><span class="icon" data-icon="temple" data-size="40"></span><span class="cj">おてら</span><span class="ce">temple</span></span><span class="it"><span class="icon" data-icon="camera" data-size="40"></span><span class="cj">しゃしん</span><span class="ce">pictures</span><span class="tktag">たくさん</span></span></div></div><div class="pcard photo"><div class="lbl">どようび</div><div style="display:flex;justify-content:center"><div class="av" data-who="lin" data-size="62"></div><div class="av" data-who="yuuki" data-size="62"></div></div><div class="props"><span class="it"><span class="icon" data-icon="cafe" data-size="40"></span><span class="cj">カフェ</span><span class="ce">café</span></span><span class="it"><span class="icon" data-icon="coffee" data-size="40"></span><span class="cj">コーヒー</span><span class="ce">coffee</span></span></div></div><div class="pcard photo"><div class="lbl">にちようび</div><div style="display:flex;justify-content:center"><div class="av" data-who="lin" data-size="62"></div></div><div class="props"><span class="it"><span class="icon" data-icon="bookstore" data-size="40"></span><span class="cj">ほんや</span><span class="ce">bookstore</span></span><span class="it"><span class="icon" data-icon="book" data-size="40"></span><span class="cj">ほん</span><span class="ce">books</span><span class="tktag">たくさん</span></span></div></div></div>
+<div class="example"><span class="lbl">Example</span><div class="s">リンさんは きんようびに アミナさんと おてらに いきました。</div><div class="s">しゃしんを たくさん とりました。</div></div>
 <div class="you"><h4><span class="bi"><span class="ja">あなたは？</span><span class="en">About you</span></span></h4><ol><li>よく だれと ご飯{はん}を 食{た}べますか。</li><li>週末{しゅうまつ}、だれと 何{なに}を しましたか。</li><li>一人{ひとり}で よく どこに 行{い}きますか。</li><li>あなたの 町{まち}に 何{なに}が たくさん ありますか。</li></ol></div>
 </section>
 
@@ -832,7 +840,7 @@ var ANSWERS = [
  ['Part 6 ミニ確認{かくにん}',['二時間{にじかん}','四時間半{よじかんはん}','九時間{くじかん}','一時間半{いちじかんはん}ぐらい']],
  ['Part 6 A',['七時間{しちじかん} 寝{ね}ました。','三時間半{さんじかんはん} 勉強{べんきょう}しました。','四時間半{よじかんはん} アルバイトを しました。','二時間{にじかん}ぐらい ゲームを しました。','一時間{いちじかん} テレビを 見{み}ました。']],
  ['Part 7 ミニ確認{かくにん}',['ペンと ノートを 買{か}いました。','ゆうきさんと 公園{こうえん}に 行{い}きました。','友{とも}だちと 昼{ひる}ご飯{はん}を 食{た}べました。']],
- ['Part 7 A（例{れい}）',['土曜日{どようび}に アミナさんと お寺{てら}に 行{い}きました。写真{しゃしん}を たくさん 撮{と}りました。','土曜日{どようび}に ゆうきさんと カフェで コーヒーを 飲{の}みました。','日曜日{にちようび}に 一人{ひとり}で 本屋{ほんや}に 行{い}きました。本{ほん}を 買{か}いました。']],
+ ['Part 7 A（例{れい}）',['きんようびに アミナさんと おてらに いきました。しゃしんを たくさん とりました。','どようびに ゆうきさんと カフェに いきました。コーヒーを のみました。','にちようびに ひとりで ほんやに いきました。ほんを たくさん かいました。']],
  ['Reading',['銀行{ぎんこう}の となりに あります。','ゆうきさんと 行{い}きました。','日本語{にほんご}の 本{ほん}と ざっしを 買{か}いました。','本屋{ほんや}の 近{ちか}くの レストランで 食{た}べました。','一時間{いちじかん}ぐらい 待{ま}ちました。','リンさんの 後{うし}ろに いました。']]
 ];
 
