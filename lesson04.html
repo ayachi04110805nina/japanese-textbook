@@ -453,6 +453,8 @@ table.twr .bi>.en{display:block}
 .task .tktag{font-size:.8em;vertical-align:middle;margin:0 2px}
 .pcards.wk .lbl .place{display:block;font-family:var(--jp);font-size:14px;color:#2f3c45;font-weight:700}
 .pcards.wk .lbl .place small{font-family:inherit;font-weight:400;color:#55636c;font-size:12px}
+.pts2.toset{margin-top:14px}
+.pts2.toset+.toex{margin-top:2px}
 /* end Part 7 talk */
 </style>
 </head>
@@ -462,7 +464,7 @@ table.twr .bi>.en{display:block}
   <a href="#toc">Contents</a>
   <button id="rmBtn" class="on" type="button">Romaji: ON</button>
   <button id="furiBtn" class="on" type="button">ふりがな: ON</button>
-  <a href="lesson04_student.pdf?v=202612162050" target="_blank" rel="noopener">PDF</a>
+  <a href="lesson04_student.pdf?v=202612181941" target="_blank" rel="noopener">PDF</a>
   <a href="./">All lessons</a>
 </div>
 
@@ -620,8 +622,12 @@ table.twr .bi>.en{display:block}
 <p><span class="bi"><span class="ja">「たくさん」は 名詞{めいし}の前{まえ}か、「を」「が」の後{あと}に 置{お}きます。</span><span class="en">Put たくさん before the noun, or after を / が.</span></span></p>
 <div class="tkpair"><div class="s">おてらで <b class="tn">しゃしんを</b> <b class="tk">たくさん</b> とりました。</div><div class="s">おてらで <b class="tk">たくさん</b> <b class="tn">しゃしんを</b> とりました。</div><div class="tkeq"><span class="eqm">＝</span><span class="bi"><span class="ja">どちらも 同{おな}じ 意味{いみ}です。</span><span class="en">Both mean the same: "I took a lot of pictures at the temple."</span></span></div></div><div class="tkpair"><div class="s">こうえんに <b class="tn">こどもが</b> <b class="tk">たくさん</b> います。</div><div class="s">こうえんに <b class="tk">たくさん</b> <b class="tn">こどもが</b> います。</div><div class="tkeq"><span class="eqm">＝</span><span class="bi"><span class="ja">どちらも 同{おな}じ 意味{いみ}です。</span><span class="en">Both mean the same: "There are a lot of children in the park."</span></span></div></div>
 <h3 class="sub"><span class="tag">GRAMMAR 8</span><span class="bi"><span class="ja">「と」</span><span class="en">と (and / with)</span></span></h3>
-<div class="pts2"><ul><li><span class="hl3">「と」</span>は 名詞{めいし}と 名詞{めいし}を つなぎます（AとB）。</li><li>また、<span class="hl3">「だれと」</span>するかも<span class="hl3">「と」</span>で 言{い}います。</li><li>だれとも いっしょじゃない ときは<span class="hl3">「一人{ひとり}で」</span>と 言{い}います。</li></ul><div class="en3">と joins two nouns (A and B). It also shows who you do something with. If you do something with no one, say 一人で (alone).</div></div>
-<div class="ex stack toex"><div class="s">パン <b class="to and">と</b> コーヒーを かいました。</div><div class="e">I bought bread and coffee.</div><div class="s">リンさんは アミナさん <b class="to with">と</b> カフェに いきました。</div><div class="e">Lin went to a café with Amina.</div><div class="s">わたしは <b class="hitori">ひとりで</b> えいがを みました。</div><div class="e">I watched a movie alone.</div></div>
+<div class="pts2 toset"><ul><li><span class="hl3">「と」</span>は 名詞{めいし}と 名詞{めいし}を つなぎます（AとB）。</li></ul><div class="en3">と joins two nouns (A and B).</div></div>
+<div class="ex stack toex"><div class="s">パン <b class="to and">と</b> コーヒーを かいました。</div><div class="e">I bought bread and coffee.</div></div>
+<div class="pts2 toset"><ul><li>また、<span class="hl3">「だれと」</span>するかも<span class="hl3">「と」</span>で 言{い}います。</li></ul><div class="en3">It also shows who you do something with.</div></div>
+<div class="ex stack toex"><div class="s">リンさんは アミナさん <b class="to with">と</b> カフェに いきました。</div><div class="e">Lin went to a café with Amina.</div></div>
+<div class="pts2 toset"><ul><li>だれとも いっしょじゃない ときは<span class="hl3">「一人{ひとり}で」</span>と 言{い}います。</li></ul><div class="en3">If you do something with no one, say 一人で (alone).</div></div>
+<div class="ex stack toex"><div class="s">わたしは <b class="hitori">ひとりで</b> えいがを みました。</div><div class="e">I watched a movie alone.</div></div>
 <h3 class="check"><span class="stage chk">ミニ確認{かくにん}</span><span class="bi"><span class="ja">「と」を 使{つか}って 言{い}いましょう。</span><span class="en">Say it with と.</span></span></h3>
 <ol class="items one"><li><div class="s">I bought a pen and a notebook.</div></li><li><div class="s">I went to the park with Yuuki.</div></li><li><div class="s">I ate lunch with my friend.</div></li></ol>
 <h3 class="talk"><span class="stage talk">話{はな}してみよう</span><span class="bi"><span class="ja">だれと 何{なに}を しましたか</span><span class="en">Who did what with whom?</span></span></h3>
@@ -1022,8 +1028,8 @@ btn.addEventListener('click', function(){ setFuri(document.body.classList.contai
    on a computer, on a phone, and in the printed PDF. */
 /* PAGE_BREAKS: fixed break points (index of the child that starts each new page), written by tools/fix_pages.sh.
    Using fixed points keeps page numbers identical on every device. Empty = measure in this browser. */
-var PAGE_KEEP = {"p3":[9,14],"p7":[10]};  /* p.11 = mini check, p.12 = talk A + Example box on one page */
-var PAGE_BREAKS = {"top":[],"cast":[],"vocab":[16,35,53],"p1":[10,16],"p2":[9,12,16],"p3":[9,14],"p4":[10],"p5":[5,6,8],"p6":[7],"p7":[10],"p8":[8,18],"p9":[5,12],"answers":[11,21,32,43],"teacher":[]};
+var PAGE_KEEP = {"p3":[9,14],"p7":[5,14]};  /* p.11 = mini check, p.12 = talk A + Example box on one page */
+var PAGE_BREAKS = {"top":[],"cast":[],"vocab":[16,35,53],"p1":[10,16],"p2":[9,12,16],"p3":[9,14],"p4":[10],"p5":[5,6,8],"p6":[7],"p7":[5,14],"p8":[8,18],"p9":[5,12],"answers":[11,21,32,43],"teacher":[]};
 function paginate(){
   /* split long lists / dialogues / example grids / tables into small pieces so pages can be filled */
   (function(){
