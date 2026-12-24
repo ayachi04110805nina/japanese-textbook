@@ -373,7 +373,7 @@ ruby rt{font-size:.56em;color:#3d4a53;font-weight:500}
   <a href="#toc">Contents</a>
   <button id="rmBtn" class="on" type="button">Romaji: ON</button>
   <button id="furiBtn" class="on" type="button">ふりがな: ON</button>
-  <a href="lesson02_student.pdf?v=202612201723" target="_blank" rel="noopener">PDF</a>
+  <a href="lesson02_student.pdf" target="_blank" rel="noopener">PDF</a>
   <a href="./">All lessons</a>
 </div>
 
@@ -1021,6 +1021,20 @@ if(/[?&]student/.test(location.search)){
   hideT(); setTimeout(hideT, 300); setTimeout(hideT, 1500);
 }
 </script>
-<script>/* always open the newest PDF (avoid browser cache) */document.querySelectorAll("a[href*=\x27.pdf\x27]").forEach(function(a){a.addEventListener("click",function(){a.href=a.href.split("?")[0]+"?v="+Date.now();});});</script>
+<script>/* PDF button follows the Romaji / ふりがな buttons, and always opens the newest file.
+   ?romaji=0 / ?furi=0 are used by tools/make_pdf_variants.sh to print those versions */
+(function(){
+  var b=document.body, q=location.search;
+  if(/[?&]romaji=0/.test(q)) b.classList.add('no-romaji');
+  if(/[?&]furi=0/.test(q)) b.classList.add('no-furi');
+  var links=[].slice.call(document.querySelectorAll('a[href*=".pdf"]')).map(function(a){ return [a, a.getAttribute('href').split('?')[0].replace(/\.pdf$/,'')]; });
+  function upd(){
+    var s=(document.getElementById('rmBtn')&&b.classList.contains('no-romaji')?'_noromaji':'')+(document.getElementById('furiBtn')&&b.classList.contains('no-furi')?'_nofuri':'');
+    links.forEach(function(l){ l[0].href=l[1]+s+'.pdf?v='+Date.now(); });
+  }
+  upd();
+  new MutationObserver(upd).observe(b,{attributes:true,attributeFilter:['class']});
+  links.forEach(function(l){ l[0].addEventListener('click',upd); });
+})();</script>
 </body>
 </html>
