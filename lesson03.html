@@ -287,6 +287,10 @@ table.hobby td{padding:6px}
 .cal .d{display:block;background:var(--primary-soft);color:var(--primary-dark);font-weight:700;margin:-4px -2px 4px}
 .tcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:10px 0}
 .tcard{border:2px solid var(--accent);border-radius:14px;padding:10px;background:#fff;font-family:var(--jp);line-height:2}
+/* tcard compact */
+.tcard>.icon{display:inline-block;vertical-align:middle}
+.tcard{word-break:auto-phrase}
+.tcard>.n{vertical-align:middle}
 .tcard .n{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;font-family:var(--en);margin-right:6px}
 .teacher{border:2px dashed var(--primary);border-radius:14px;padding:12px 16px;margin:12px 0}
 .teacher h4{margin:0 0 6px;color:var(--primary-dark)}
@@ -373,7 +377,7 @@ ruby rt{font-size:.56em;color:#3d4a53;font-weight:500}
   <a href="#toc">Contents</a>
   <button id="rmBtn" class="on" type="button">Romaji: ON</button>
   <button id="furiBtn" class="on" type="button">ふりがな: ON</button>
-  <a href="lesson03_student.pdf" target="_blank" rel="noopener">PDF</a>
+  <a href="lesson03_student.pdf?v=202612271200" target="_blank" rel="noopener">PDF</a>
   <a href="./">All lessons</a>
 </div>
 
@@ -875,6 +879,33 @@ btn.addEventListener('click', function(){ setFuri(document.body.classList.contai
 /* PAGE_BREAKS: fixed break points (index of the child that starts each new page), written by tools/fix_pages.sh.
    Using fixed points keeps page numbers identical on every device. Empty = measure in this browser. */
 var PAGE_BREAKS = {"top":[],"cast":[],"vocab":[18,37,56],"p1":[5],"p2":[9],"p3":[9],"p4":[5,10],"p5":[8],"p6":[8],"p7":[12,24],"p8":[5],"answers":[12,23],"teacher":[]};
+/* SPREAD: when a page has empty space at the bottom, share part of it between the blocks (A / B / C, headings, boxes) so nothing looks cramped */
+function spreadPages(pages){
+  var MM = 96/25.4, LIMIT = (297-14)*MM - 14, SMALL = 40, HEAD = 56, BIG = 78;   /* px: before a box / a heading / A-B-C tasks and the checklist */
+  pages.forEach(function(pg){
+    if(pg.offsetWidth < 780 || pg.classList.contains('cover')) return;   /* phone layout has no fixed page height */
+    var kids = [].slice.call(pg.children).filter(function(k){ return k.offsetHeight > 0; }), jobs = [], sum = 0;
+    if(kids.length < 2) return;
+    var plain = pg.classList.contains('vocab') || pg.classList.contains('ans');
+    var target = function(k, p){
+      if(plain) return 30;
+      if(k.classList.contains('task') || (k.classList.contains('note') && /チェックリスト/.test(k.textContent))) return BIG;
+      return /^H3$/.test(k.tagName) ? HEAD : SMALL;
+    };
+    var head = function(k){ return /^H[2-4]$/.test(k.tagName) || k.classList.contains('task') || k.classList.contains('part-head'); };
+    var start = function(k){ return /^H3$/.test(k.tagName) || k.classList.contains('task') || ['note','you','tip','teacher'].some(function(c){ return k.classList.contains(c); }); };
+    for(var i = 1; i < kids.length; i++){
+      var k = kids[i], p = kids[i-1];
+      if(!start(k) || (head(p) && !(p.classList.contains('task') && !head(k)) && !(p.classList.contains('task') && k.classList.contains('task')))) continue;
+      var gap = k.offsetTop - (p.offsetTop + p.offsetHeight), want = target(k, p) - gap;
+      if(want > 3){ jobs.push([k, gap, want]); sum += want; }
+    }
+    var last = kids[kids.length-1], free = LIMIT - (last.offsetTop + last.offsetHeight);
+    if(!jobs.length || free < 24) return;
+    var f = Math.min(1, free * 0.75 / sum);
+    jobs.forEach(function(j){ j[0].style.marginTop = Math.round(Math.max(j[1], parseFloat(getComputedStyle(j[0]).marginTop) || 0) + j[2] * f) + 'px'; });
+  });
+}
 function paginate(){
   /* split long lists / dialogues / example grids / tables into small pieces so pages can be filled */
   (function(){
@@ -963,6 +994,7 @@ function paginate(){
     });
   });
   body.removeChild(measure);
+  spreadPages(pages);
   if(romajiOff) body.classList.add('no-furi'); if(rmOff) body.classList.add('no-romaji');
   window.FOUND_BREAKS = found;
   if(/[?&]measure/.test(location.search)) document.title = 'BREAKS ' + JSON.stringify(found);
