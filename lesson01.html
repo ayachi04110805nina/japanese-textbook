@@ -248,7 +248,7 @@ ruby rt{font-size:.56em;color:#3d4a53;font-weight:500}
   <span class="tt">Lesson 1 · はじめまして</span>
   <a href="#toc">Contents</a>
   <button id="rmBtn" class="on" type="button">Romaji: ON</button>
-  <a href="lesson01.pdf?v=202612271200" target="_blank" rel="noopener">PDF</a>
+  <a href="lesson01.pdf?v=202612271205" target="_blank" rel="noopener">PDF</a>
   <a href="./">All lessons</a>
 </div>
 
@@ -1297,9 +1297,10 @@ var PAGE_KEEP = {"cast":[4,6]};  /* character cards stay on the first cast page 
 var PAGE_BREAKS = {"top":[],"cast":[4,6],"vocab":[17,40,62,85],"p0":[10],"p1":[13,17,20],"p2":[11,18],"p3":[10,14,17,22,29,36],"p4":[11,18,23],"p5":[6,14,20],"p6":[14,19],"p7":[9],"answers":[12,25,34]};
 /* SPREAD: when a page has empty space at the bottom, share part of it between the blocks (A / B / C, headings, boxes) so nothing looks cramped */
 function spreadPages(pages){
-  var MM = 96/25.4, LIMIT = (297-14)*MM - 14, SMALL = 40, HEAD = 56, BIG = 78;   /* px: before a box / a heading / A-B-C tasks and the checklist */
+  var MM = 96/25.4, LIMIT = (297-14)*MM - 14, SMALL = 40, HEAD = 56, BIG = 112;   /* px: before a box / a heading / A-B-C tasks and the checklist */
   pages.forEach(function(pg){
-    if(pg.offsetWidth < 780 || pg.classList.contains('cover')) return;   /* phone layout has no fixed page height */
+    if(pg.classList.contains('cover')) return;
+    var phone = pg.offsetWidth < 780;   /* phone layout has no fixed page height */
     var kids = [].slice.call(pg.children).filter(function(k){ return k.offsetHeight > 0; }), jobs = [], sum = 0;
     if(kids.length < 2) return;
     var plain = pg.classList.contains('vocab') || pg.classList.contains('ans');
@@ -1317,8 +1318,8 @@ function spreadPages(pages){
       if(want > 3){ jobs.push([k, gap, want]); sum += want; }
     }
     var last = kids[kids.length-1], free = LIMIT - (last.offsetTop + last.offsetHeight);
-    if(!jobs.length || free < 24) return;
-    var f = Math.min(1, free * 0.75 / sum);
+    if(!jobs.length || (!phone && free < 24)) return;
+    var f = phone ? 0.6 : Math.min(1, free * 0.75 / sum);
     jobs.forEach(function(j){ j[0].style.marginTop = Math.round(Math.max(j[1], parseFloat(getComputedStyle(j[0]).marginTop) || 0) + j[2] * f) + 'px'; });
   });
 }
