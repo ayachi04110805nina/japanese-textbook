@@ -373,6 +373,14 @@ table.ct td b{color:var(--accent)}
 table.ms td.en{font-family:var(--en);font-style:italic;font-size:.92rem;color:#36434c}
 .items.two{grid-template-columns:1fr 1fr!important}
 .many{display:flex;flex-wrap:wrap;justify-content:center;gap:2px;min-height:72px;align-content:center}
+/* lesson 14 phone layout */
+@container (max-width:600px){
+.givs,.probs{grid-template-columns:1fr!important}
+.pcards:has(.gd){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.pcards:has(.gd .gp ~ .gp),.pcards:has(.hz){grid-template-columns:1fr!important}
+.pcard .gd{gap:4px}
+.pcard .gd .icon svg{max-width:30px;height:auto}
+}
 /* cover contents: 2 columns, read top to bottom (2026-11-23) */
 .cover .toc{display:grid;grid-template-columns:1fr 1fr;column-gap:32px;columns:auto;max-width:none}
 .cover .toc li{min-width:0}
@@ -403,7 +411,7 @@ table.ms td.en{font-family:var(--en);font-style:italic;font-size:.92rem;color:#3
   <span class="tt">Lesson 14 · 誕生日プレゼント</span>
   <a href="#toc">Contents</a>
   <button id="furiBtn" class="on" type="button">ふりがな: ON</button>
-  <a href="lesson14_student.pdf?v=202612271225" target="_blank" rel="noopener">PDF</a>
+  <a href="lesson14_student.pdf?v=202612271227" target="_blank" rel="noopener">PDF</a>
   <a href="./">All lessons</a>
 </div>
 
