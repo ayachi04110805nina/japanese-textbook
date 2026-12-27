@@ -264,9 +264,11 @@ table.hobby td{padding:6px}
 .party .p{position:relative;text-align:center}
 .party .p .act{position:absolute;right:2px;top:52px}
 .party .p .nm{font-family:var(--jp);font-weight:700;line-height:2}
-.bags{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:10px 0}
+.bags{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:10px 0}
 .bag{text-align:center}
 .bag .in{margin:6px auto 0;width:100%;min-height:92px;border:3px solid #8a6a4a;border-top-width:10px;border-radius:6px 6px 22px 22px;background:#fbf2e6;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px;padding:6px}
+.bag{position:relative}
+.bag.exm .lbl{position:absolute;left:0;top:0;font-size:12px;font-weight:800;color:var(--accent,#e2683f);border:1.5px solid currentColor;border-radius:6px;padding:1px 7px;background:#fff}
 .bag .nm{font-family:var(--jp);font-weight:700;line-height:2}
 .grid12{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:10px 0}
 .grid12 .g{text-align:center;border:1.5px solid var(--line);border-radius:12px;padding:6px 2px;background:#fff}
@@ -362,7 +364,7 @@ p.task.plain .q{color:var(--accent);font-weight:800}
   <span class="tt">Lesson 8 · パーティー</span>
   <a href="#toc">Contents</a>
   <button id="furiBtn" class="on" type="button">ふりがな: ON</button>
-  <a href="lesson08_student.pdf" target="_blank" rel="noopener">PDF</a>
+  <a href="lesson08_student.pdf?v=202612271138" target="_blank" rel="noopener">PDF</a>
   <a href="./">All lessons</a>
 </div>
 <section class="page cover" id="top">
@@ -528,8 +530,8 @@ p.task.plain .q{color:var(--accent);font-weight:800}
 <ol class="items one"><li><div class="s">週末{しゅうまつ}、何{なに}か しますか。</div></li><li><div class="s">きのう、何{なに}か 買{か}いましたか。</div></li><li><div class="s">今{いま}、何{なに}か 飲{の}んでいますか。</div></li></ol>
 <h3 class="talk"><span class="stage talk">話{はな}してみよう</span><span class="bi"><span class="ja">かばんの中{なか}</span><span class="en">What's in the bag?</span></span></h3>
 <p class="task"><b>A.</b><span class="bi"><span class="ja">「〜さんのかばんの中{なか}に 何{なに}か ありますか」と 聞{き}いて、答{こた}えましょう。</span><span class="en">Ask and answer: 〜さんのかばんの中に何かありますか.</span></span></p>
-<div class="bags"><div class="bag"><div class="av" data-who="raj" data-size="60"></div><div class="nm">ラジ</div><div class="in"><span class="icon" data-icon="camera" data-size="40"></span><span class="icon" data-icon="book" data-size="40"></span><span class="icon" data-icon="chopsticks" data-size="40"></span></div></div><div class="bag"><div class="av" data-who="lucas" data-size="60"></div><div class="nm">ルーカス</div><div class="in"></div></div><div class="bag"><div class="av" data-who="amina" data-size="60"></div><div class="nm">アミナ</div><div class="in"><span class="icon" data-icon="phone" data-size="40"></span><span class="icon" data-icon="cup" data-size="40"></span></div></div></div>
-<div class="example"><span class="lbl">Example</span><div class="s">Q：ルーカスさんの かばんの中{なか}に 何{なに}か ありますか。　A：いいえ、何{なに}も ありません。</div></div>
+<div class="bags"><div class="bag exm"><span class="lbl">Example</span><div class="av" data-who="lin" data-size="60"></div><div class="nm">リン</div><div class="in"><span class="icon" data-icon="umbrella" data-size="40"></span></div></div><div class="bag"><div class="av" data-who="raj" data-size="60"></div><div class="nm">ラジ</div><div class="in"><span class="icon" data-icon="camera" data-size="40"></span><span class="icon" data-icon="book" data-size="40"></span><span class="icon" data-icon="chopsticks" data-size="40"></span></div></div><div class="bag"><div class="av" data-who="lucas" data-size="60"></div><div class="nm">ルーカス</div><div class="in"></div></div><div class="bag"><div class="av" data-who="amina" data-size="60"></div><div class="nm">アミナ</div><div class="in"><span class="icon" data-icon="phone" data-size="40"></span><span class="icon" data-icon="cup" data-size="40"></span></div></div></div>
+<div class="example"><span class="lbl">Example</span><div class="s">Q：リンさんの かばんの中{なか}に 何{なに}か ありますか。　A：はい、かさが あります。</div></div>
 <div class="you"><h4><span class="bi"><span class="ja">あなたは？</span><span class="en">About you</span></span></h4><ol><li>今朝{けさ}、何{なに}か 食{た}べましたか。何{なに}を 食{た}べましたか。</li><li>きのう、何{なに}か 買{か}いましたか。</li><li>今日{きょう}、何{なに}か 宿題{しゅくだい}が ありますか。</li><li>今{いま}、かばんの中{なか}に 何{なに}が ありますか。</li><li>来月{らいげつ}、何{なに}か 楽{たの}しいことを しますか。</li></ol></div>
 </section>
 
@@ -635,6 +637,7 @@ function avatar(who, size){
 
 /* ============ icons (same flat style and palette as the characters) ============ */
 var ICON = {
+  umbrella:'<path d="M10 32q22-26 44 0z" fill="#3a86a6"/><path d="M32 32v18q0 5-5 5t-5-5" fill="none" stroke="#26323a" stroke-width="3" stroke-linecap="round"/>',
   book:'<rect x="16" y="15" width="32" height="35" rx="3" fill="#3a86a6"/><rect x="16" y="15" width="6" height="35" fill="#2b6b85"/><rect x="28" y="23" width="14" height="3" rx="1.5" fill="#fff" opacity=".85"/><rect x="28" y="29" width="10" height="3" rx="1.5" fill="#fff" opacity=".6"/>',
   racket:'<ellipse cx="38" cy="24" rx="12" ry="14" fill="#fff" stroke="#e2683f" stroke-width="4"/><path d="M38 12v24M27 24h22M30 17h16M30 31h16M32 13v22M44 13v22" stroke="#e2683f" stroke-width="1" opacity=".45"/><path d="M31 36L19 52" stroke="#5d6f7e" stroke-width="6" stroke-linecap="round"/>',
   camera:'<rect x="12" y="22" width="40" height="26" rx="5" fill="#26323a"/><rect x="22" y="17" width="12" height="7" rx="2" fill="#26323a"/><circle cx="32" cy="35" r="9" fill="#9ccbd6"/><circle cx="32" cy="35" r="5" fill="#1d7a8a"/><circle cx="45" cy="27" r="2" fill="#f2b134"/>',
@@ -712,7 +715,7 @@ var ANSWERS = [
  ['Part 6 A',['リンさんは 料理{りょうり}するのが 上手{じょうず}です。運転{うんてん}するのが 下手{へた}です。','ゆうきさんは 写真{しゃしん}を 撮{と}るのが 上手{じょうず}です。掃除{そうじ}するのが きらいです。','アミナさんは 泳{およ}ぐのが 上手{じょうず}です。早{はや}く 起{お}きるのが きらいです。','ラジさんは 食{た}べるのが 好{す}きです。料理{りょうり}するのが 下手{へた}です。','ルーカスさんは 歌{うた}うのが 好{す}きです。洗濯{せんたく}するのが きらいです。']],
  ['Part 7 A',['リンさんが 料理{りょうり}しています。','ゆうきさんが 写真{しゃしん}を 撮{と}っています。','アミナさんが 飲{の}み物{もの}を 飲{の}んでいます。','ラジさんが はしを 洗{あら}っています。','ルーカスさんが 歌{うた}っています。']],
  ['Part 8 ミニ確認{かくにん}（例{れい}）',['はい、買{か}い物{もの}を します。／いいえ、何{なに}も しません。','はい、本{ほん}を 買{か}いました。／いいえ、何{なに}も 買{か}いませんでした。','はい、コーヒーを 飲{の}んでいます。／いいえ、何{なに}も 飲{の}んでいません。']],
- ['Part 8 A',['ラジさんの かばんの中{なか}には、カメラと 本{ほん}と はしが あります。','ルーカスさんの かばんの中{なか}には、何{なに}も ありません。','アミナさんの かばんの中{なか}には、スマホと 飲{の}み物{もの}が あります。']],
+ ['Part 8 A',['ラジさん：はい、カメラと 本{ほん}と はしが あります。','ルーカスさん：いいえ、何{なに}も ありません。','アミナさん：はい、スマホと 飲{の}み物{もの}が あります。']],
  ['Reading Ⅰ・Ⅱ',['ゆうきさんと アミナさんと ラジさんと ルーカスさんが 来{き}ます。','土曜日{どようび}は 忙{いそが}しいと 言{い}っていましたから。','飲{の}み物{もの}を 持{も}っていきます。','いいえ、あまり しません。でも、食{た}べるのは 大好{だいす}きです。','ルーカスさんが 遅{おそ}くなりました。']],
  ['Reading Ⅲ',['東京{とうきょう}で ホームステイを しています。','会社員{かいしゃいん}で、毎日{まいにち} とても 忙{いそが}しいです。','料理{りょうり}するのが 上手{じょうず}です。','「夜{よる}遅{おそ}く、お風呂{ふろ}に 入{はい}らないでください」と 言{い}っていました。','いつも お風呂{ふろ}で 歌{うた}っていますから。']]
 ];
